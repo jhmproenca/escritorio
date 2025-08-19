@@ -35,23 +35,17 @@
 }
 
 body {
-    background-color: var(--cor2);
-}
-
-header {
     background-color: #474747;
-    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.438);
 }
 
 header img {
     display: block;
-    max-height: 250px;
-    margin: auto;
+    max-height: 200px;
     padding: 10px;
 }
 
 nav {
-    text-align: center;
+    text-align: left;
     padding: 10px 0;
     
 }
@@ -60,7 +54,7 @@ nav a {
     font-family: 'filena';
     letter-spacing: 1px;
     padding: 10px 20px;
-    color: white;
+    color: rgb(0, 0, 0);
     font-size: 1em;
     text-decoration: none;
     transition: 0.5s;
@@ -82,10 +76,24 @@ main {
     border-radius: 0 0 10px 10px;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
+main section {
+    display: flex;         /* coloca os elementos lado a lado */
+    align-items: center;   /* alinha verticalmente ao centro */
+    gap: 20px;             /* espaço entre a imagem e o texto */
+}
+
+.texto {
+    max-width: 400px;
+}
+
+.imagem img{
+    max-width: 100%;  /* deixa a imagem responsiva */
+    height: auto;
+}
 
 main h1 {
-    text-align: center;
-    font-family: 'eyesome',var(--fonte-padrao);
+    text-align: left;
+    font-family: 'filena',var(--fonte-padrao);
     font-size: 4em;
     margin: 30px 0;
     font-weight: 600;
